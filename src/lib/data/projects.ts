@@ -236,7 +236,7 @@ export const projects: Project[] = [
     status: "ACTIVE",
     year: "2026",
     summary:
-      "COO at Growency, a sales and go-to-market agency. Working with Kairos Health (YC F26), Posting Machine, and Corsair (YC W25).",
+      "COO at Growency, a sales and go-to-market agency. Working with Kairos Health (YC F26) and Corsair (YC W25).",
     technologies: ["Agency operations", "Sales GTM", "Client delivery"],
     currentState:
       "Working as COO across Growency's agency operations and sales GTM engagements.",
@@ -256,14 +256,6 @@ export const projects: Project[] = [
         links: [
           { label: "YC LAUNCH", href: "https://www.ycombinator.com/launches/LfH-kairo-health-the-ai-healthcare-workforce" },
           { label: "LINKEDIN", href: "https://www.linkedin.com/company/kairoshealth/" },
-        ],
-      },
-      {
-        id: "posting-machine",
-        name: "Posting Machine",
-        context: "CLIENT",
-        links: [
-          { label: "LINKEDIN", href: "https://www.linkedin.com/company/postingmachine/" },
         ],
       },
       {
